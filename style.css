@@ -1,0 +1,94 @@
+body{
+     background: linear-gradient(to right, #023c34, #355e65);
+}
+#main-div{
+    width: 1195px;
+    margin: 20px auto auto 130px;
+    box-shadow: 6px 8px 15px rgba(0,0,0,0.6);
+    background-color : transparent;
+    border-radius: 10px;
+}
+#first-side{
+    background-color: #287313;
+    display: inline-block;
+    width: 600px;
+    height: 750px;
+    margin-right: -9px;
+    border-radius: 10px 0 0 10px  ;
+}
+#second-side{
+    background-color: #73ff0f;
+    display: inline-block;
+    width: 600px;
+    height: 750px;
+    vertical-align: top;
+    border-radius: 0 10px 10px 0;
+}
+.main-score-box , .temp-score-box{
+    margin: 100px auto 40px 180px;
+    padding:7px 20px 10px 20px;
+    width: 200px;
+    text-align: center;
+    background: snow;
+    box-shadow: 6px 8px 20px rgba(0,0,0,0.6);
+    border-radius: 10px;
+    transition: all 0.3s ;
+}
+.temp-score-box{
+    margin-top: 160px;
+}
+#second-player-temp-score , #first-player-temp-score , #second-player-score , #first-player-score{
+    font-size: 20px;
+    font-weight: bold;
+}
+.button{
+    position: absolute;
+    color: green;
+    border-radius: 5px;
+    padding: 7px 11px 7px 11px;
+    border-color: transparent;
+    font-weight: bold;
+    font-size: 17px;
+    background-color : #e4eadf;
+    transition: all 0.3s ;
+    cursor : pointer;
+}
+#hold-button[disabled] , #roll-dice-button[disabled] {
+    background-color: #ccc;
+    color: #666;
+    cursor: not-allowed;
+}
+#img{
+    position: absolute;
+    top: 320px;
+    left : 645px;
+    width: 170px;
+    height: 140px;
+    border-radius: 10px;
+    transition: all 0.3s;
+    transform: scale(0);
+    display: inline-block;
+}
+#start-game-button{
+    width: 140px;
+    height: 35px;
+    left : 665px;
+    top: 100px;
+}
+#roll-dice-button{
+    width: 120px;
+    height: 35px;
+    left : 675px;
+    top: 620px;
+}
+#hold-button{
+    width: 80px;
+    height: 35px;
+    left : 695px;
+    top: 700px;
+}
+.button:hover,.main-score-box:hover,.temp-score-box:hover,#img:hover{
+    transform: scale(1.1);
+    border-radius: 10px;
+    box-shadow: 3px 4px 20px rgba(0,0,0,0.6);
+}
